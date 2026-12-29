@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891710123807",
+    "project_id": "quotewise-385cb",
+    "storage_bucket": "quotewise-385cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891710123807:android:4d1350c984406d07c70a2a",
+        "android_client_info": {
+          "package_name": "com.example.quotewise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYbc34CBrC8LnPo-3pTarZA2t5sI_wmiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
